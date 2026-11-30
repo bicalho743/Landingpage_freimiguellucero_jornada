@@ -2097,5 +2097,26 @@
     setTimeout(updateCarousel, 300);
     }
 </script>
+<script>
+  // Repassa a origem da visita (utm_*, src, sck, fbclid) para o checkout da Kiwify,
+  // para cada venda ficar ligada ao perfil e à rede de onde a pessoa veio.
+  (function () {
+    var nomes = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src', 'sck', 'fbclid'];
+    var url = new URLSearchParams(location.search);
+    var guardado = {};
+    try { guardado = JSON.parse(sessionStorage.getItem('origem_visita') || '{}'); } catch (e) {}
+    var origem = {};
+    nomes.forEach(function (n) { var v = url.get(n) || guardado[n]; if (v) origem[n] = v.slice(0, 200); });
+    try { sessionStorage.setItem('origem_visita', JSON.stringify(origem)); } catch (e) {}
+    if (!Object.keys(origem).length) return;
+    document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function (a) {
+      try {
+        var destino = new URL(a.href);
+        Object.keys(origem).forEach(function (n) { if (!destino.searchParams.has(n)) destino.searchParams.set(n, origem[n]); });
+        a.href = destino.toString();
+      } catch (e) {}
+    });
+  })();
+</script>
 </body>
 </html>
