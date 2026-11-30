@@ -10,11 +10,13 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - Vendas pela Kiwify (o checkout identifica o produtor). Não é app: Expo, Codemagic, RevenueCat e lojas não se aplicam.
 - Contato público: `freimiguel@gmail.com` (desde 20/11/2026; antes era corujalabs.dev@gmail.com).
 
-## Onde paramos (26/11/2026)
+## Onde paramos (30/11/2026)
 - **Confirmar** que `freimiguel@gmail.com` é uma caixa do Solano (mandar um e-mail de teste): ele aparece no pedido de reembolso dos termos.
 - **Pendente (do Portfólio do Hub):** os PDFs pagos continuam no histórico deste repositório público; tornar o
   repositório privado (o GitHub Pages grátis exige repositório público: avaliar outra hospedagem) ou limpar o histórico.
-- **Pendente:** alinhar o nome da landing ("Diário do Despertar") com o produto no checkout da Kiwify ("Caminhando com Deus").
+- **Decidido (30/11):** o nome oficial é **"Diário do Despertar"**. A landing já usa esse nome.
+  **Falta o Solano** renomear o produto na Kiwify (hoje "Caminhando com Deus — Uma Jornada de Cura"). Depois disso, apagar
+  o aviso sobre o nome do checkout em `index.html` (classe `checkout-note`) e em `termos.html` (seção 1).
 
 ## Regras
 - Repositório público: nunca colocar chaves, senhas ou dados de compradores.
