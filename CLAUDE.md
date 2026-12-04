@@ -10,13 +10,17 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - Vendas pela Kiwify (o checkout identifica o produtor). Não é app: Expo, Codemagic, RevenueCat e lojas não se aplicam.
 - Contato público: `freimiguel@gmail.com` (desde 20/11/2026; antes era corujalabs.dev@gmail.com).
 
-## Onde paramos (30/11/2026)
+## Onde paramos (04/12/2026)
 - **Confirmar** que `freimiguel@gmail.com` é uma caixa do Solano (mandar um e-mail de teste): ele aparece no pedido de reembolso dos termos.
 - **Pendente (do Portfólio do Hub):** os PDFs pagos continuam no histórico deste repositório público; tornar o
   repositório privado (o GitHub Pages grátis exige repositório público: avaliar outra hospedagem) ou limpar o histórico.
 - **Decidido (30/11):** o nome oficial é **"Diário do Despertar"**. A landing já usa esse nome.
   **Falta o Solano** renomear o produto na Kiwify (hoje "Caminhando com Deus — Uma Jornada de Cura"). Depois disso, apagar
   o aviso sobre o nome do checkout em `index.html` (classe `checkout-note`) e em `termos.html` (seção 1).
+- **App do Frei (em estudo, 04/12):** o Solano quer transformar o **Agenda MEI** (`com.agendamei.app`, já na Play, sem vendas)
+  no app do Frei. Nada foi alterado no Agenda MEI ainda. Referência de oferta: devocionalmariano.com.br.
+- **Regras do Frei afrouxadas (04/12)** na pasta `Frei Miguel Bot` (só commit local, sem repositório no GitHub): venda, emoção e
+  temas de graça liberados; ficam fora garantir cura/dinheiro e as proteções para quem está em crise.
 
 ## Regras
 - Repositório público: nunca colocar chaves, senhas ou dados de compradores.
