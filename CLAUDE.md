@@ -21,6 +21,9 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   no app do Frei. Nada foi alterado no Agenda MEI ainda. Referência de oferta: devocionalmariano.com.br.
 - **Regras do Frei afrouxadas (04/12)** na pasta `Frei Miguel Bot` (só commit local, sem repositório no GitHub): venda, emoção e
   temas de graça liberados; ficam fora garantir cura/dinheiro e as proteções para quem está em crise.
+- **ManyChat (04/12):** rascunho "Quando alguém novo começa a te seguir" pronto na conta que tem o @freimiguellucero
+  ("new WhatsApp account"), **não ativado**. O link leva à landing com `utm_campaign=boas-vindas-seguidores`.
+  Depende do Solano: plano da conta (limite do grátis atingido) e OK para ativar.
 
 ## Regras
 - Repositório público: nunca colocar chaves, senhas ou dados de compradores.
