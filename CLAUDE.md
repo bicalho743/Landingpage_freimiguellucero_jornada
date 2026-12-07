@@ -27,7 +27,7 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   "Sim, quero rezar", 2 clicaram no link de presentes (`meli.la/1Y78rJp`, afiliado Mercado Livre).
   **Editada em 07/12:** o gatilho agora vai direto à mensagem com saudação + oração ("Responder de forma privada"),
   sem o botão "Vamos rezar?". A mensagem antiga "#4" ficou solta no fluxo. Comparar o funil em ~14/12. O link de afiliado
-  em DM pode ferir a regra de canais públicos do Mercado Livre: decidir com o Solano.
+  em DM pode ferir a regra de canais públicos do Mercado Livre; **o Solano decidiu manter (07/12)**.
 - **Afiliado Mercado Livre (05/12):** 4 Stories de Natal escritos para o "Meu Diário de Oração 2027 + terço" (R$ 139,
   ~16% de comissão). Não mandar link de afiliado por DM (regra de canais públicos).
 
