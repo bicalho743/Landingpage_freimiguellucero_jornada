@@ -24,7 +24,9 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - **ManyChat (07/12):** a conta antiga com ~15 mil contatos foi **excluída** (o rascunho de 04/12 sumiu com ela).
   O @freimiguellucero agora está na conta **FreiMiguellucero** (plano grátis, logada no "Browser 1" do Chrome).
   A automação LIVE "Diga 'Oi' para seus novos seguidores" (montada pelo Solano) rodou 221 vezes: 16% abriram, 5 clicaram
-  "Sim, quero rezar", 2 clicaram no link de presentes (`meli.la/1Y78rJp`, afiliado Mercado Livre). O link de afiliado
+  "Sim, quero rezar", 2 clicaram no link de presentes (`meli.la/1Y78rJp`, afiliado Mercado Livre).
+  **Editada em 07/12:** o gatilho agora vai direto à mensagem com saudação + oração ("Responder de forma privada"),
+  sem o botão "Vamos rezar?". A mensagem antiga "#4" ficou solta no fluxo. Comparar o funil em ~14/12. O link de afiliado
   em DM pode ferir a regra de canais públicos do Mercado Livre: decidir com o Solano.
 - **Afiliado Mercado Livre (05/12):** 4 Stories de Natal escritos para o "Meu Diário de Oração 2027 + terço" (R$ 139,
   ~16% de comissão). Não mandar link de afiliado por DM (regra de canais públicos).
