@@ -10,7 +10,7 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - Vendas pela Kiwify (o checkout identifica o produtor). Não é app: Expo, Codemagic, RevenueCat e lojas não se aplicam.
 - Contato público: `freimiguel@gmail.com` (desde 20/11/2026; antes era corujalabs.dev@gmail.com).
 
-## Onde paramos (04/12/2026)
+## Onde paramos (07/12/2026)
 - **Confirmar** que `freimiguel@gmail.com` é uma caixa do Solano (mandar um e-mail de teste): ele aparece no pedido de reembolso dos termos.
 - **Pendente (do Portfólio do Hub):** os PDFs pagos continuam no histórico deste repositório público; tornar o
   repositório privado (o GitHub Pages grátis exige repositório público: avaliar outra hospedagem) ou limpar o histórico.
@@ -21,9 +21,12 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   no app do Frei. Nada foi alterado no Agenda MEI ainda. Referência de oferta: devocionalmariano.com.br.
 - **Regras do Frei afrouxadas (04/12)** na pasta `Frei Miguel Bot` (só commit local, sem repositório no GitHub): venda, emoção e
   temas de graça liberados; ficam fora garantir cura/dinheiro e as proteções para quem está em crise.
-- **ManyChat (04/12):** rascunho "Quando alguém novo começa a te seguir" pronto na conta que tem o @freimiguellucero
-  ("new WhatsApp account"), **não ativado**. O link leva à landing com `utm_campaign=boas-vindas-seguidores`.
-  Depende do Solano: plano da conta (limite do grátis atingido) e OK para ativar.
+- **ManyChat (07/12):** a conta com ~15 mil contatos (que tinha o @freimiguellucero, as automações de comentário e o
+  rascunho de boas-vindas) **foi excluída**. Nada foi enviado aos seguidores da semana de 01/12. Próximo passo: conta nova
+  (grátis até 1.000 contatos), reconectar o Instagram e recriar a boas-vindas; o link vai à landing com
+  `utm_campaign=boas-vindas-seguidores`. Depende do Solano: login no ManyChat e OK para ativar.
+- **Afiliado Mercado Livre (05/12):** 4 Stories de Natal escritos para o "Meu Diário de Oração 2027 + terço" (R$ 139,
+  ~16% de comissão). Não mandar link de afiliado por DM (regra de canais públicos).
 
 ## Regras
 - Repositório público: nunca colocar chaves, senhas ou dados de compradores.
