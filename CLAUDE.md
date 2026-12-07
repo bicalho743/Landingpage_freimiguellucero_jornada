@@ -21,10 +21,11 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   no app do Frei. Nada foi alterado no Agenda MEI ainda. Referência de oferta: devocionalmariano.com.br.
 - **Regras do Frei afrouxadas (04/12)** na pasta `Frei Miguel Bot` (só commit local, sem repositório no GitHub): venda, emoção e
   temas de graça liberados; ficam fora garantir cura/dinheiro e as proteções para quem está em crise.
-- **ManyChat (07/12):** a conta com ~15 mil contatos (que tinha o @freimiguellucero, as automações de comentário e o
-  rascunho de boas-vindas) **foi excluída**. Nada foi enviado aos seguidores da semana de 01/12. Próximo passo: conta nova
-  (grátis até 1.000 contatos), reconectar o Instagram e recriar a boas-vindas; o link vai à landing com
-  `utm_campaign=boas-vindas-seguidores`. Depende do Solano: login no ManyChat e OK para ativar.
+- **ManyChat (07/12):** a conta antiga com ~15 mil contatos foi **excluída** (o rascunho de 04/12 sumiu com ela).
+  O @freimiguellucero agora está na conta **FreiMiguellucero** (plano grátis, logada no "Browser 1" do Chrome).
+  A automação LIVE "Diga 'Oi' para seus novos seguidores" (montada pelo Solano) rodou 221 vezes: 16% abriram, 5 clicaram
+  "Sim, quero rezar", 2 clicaram no link de presentes (`meli.la/1Y78rJp`, afiliado Mercado Livre). O link de afiliado
+  em DM pode ferir a regra de canais públicos do Mercado Livre: decidir com o Solano.
 - **Afiliado Mercado Livre (05/12):** 4 Stories de Natal escritos para o "Meu Diário de Oração 2027 + terço" (R$ 139,
   ~16% de comissão). Não mandar link de afiliado por DM (regra de canais públicos).
 
