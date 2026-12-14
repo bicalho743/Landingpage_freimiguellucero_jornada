@@ -10,7 +10,16 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - Vendas pela Kiwify (o checkout identifica o produtor). Não é app: Expo, Codemagic, RevenueCat e lojas não se aplicam.
 - Contato público: `freimiguel@gmail.com` (desde 20/11/2026; antes era corujalabs.dev@gmail.com).
 
-## Onde paramos (07/12/2026)
+## Onde paramos (14/12/2026)
+- **Quiz no ar (14/12):** a `index.html` abre com um quiz de 4 passos (dor, tempo, decisão, oferta), depois os depoimentos,
+  "Preparando a sua jornada" e a página de venda com uma faixa personalizada pela resposta 1. Modelo: jornadacomdeus.pages.dev
+  (produto "Jornada com Deus", do Solano). Pular o quiz: `?direto=1` ou link com `#`; quem já fez não vê de novo na mesma aba.
+- **Depoimentos (14/12):** 4 depoimentos reais de leitores do Jornada com Deus (Márcio, Verônica, Carlos, Ana), no quiz e na
+  seção `#depoimentos`, cada um com o nome do material que leu (lista `DEPOIMENTOS` no fim da `index.html`). Círculo com a
+  inicial no lugar de foto: não usar rosto gerado por IA para pessoa real.
+- **Próximo:** levar ao Diário do Despertar o que o Jornada com Deus tem e o Frei não (atitude prática por dia, orações pela
+  família, diário de gratidão, guia "momento a sós"). A área de membros do Jornada pede login no Chrome.
+  Pedido "cadastrar no perfil da Tâmara": esclarecer com o Solano.
 - **Confirmar** que `freimiguel@gmail.com` é uma caixa do Solano (mandar um e-mail de teste): ele aparece no pedido de reembolso dos termos.
 - **Pendente (do Portfólio do Hub):** os PDFs pagos continuam no histórico deste repositório público; tornar o
   repositório privado (o GitHub Pages grátis exige repositório público: avaliar outra hospedagem) ou limpar o histórico.

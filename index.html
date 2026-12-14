@@ -1476,9 +1476,160 @@
         width: 100%;
       }
     }
+
+    /* ===== QUIZ DE ENTRADA ===== */
+    .quiz {
+      position: fixed; inset: 0; z-index: 2147483000; overflow-y: auto;
+      background: linear-gradient(180deg, var(--parchment) 0%, var(--linen) 55%, var(--white) 100%);
+      font-family: var(--font-body); color: var(--ink);
+    }
+    .quiz[hidden] { display: none; }
+    body.quiz-aberto { overflow: hidden; }
+    .quiz-inner { max-width: 520px; margin: 0 auto; padding: 22px 20px 48px; min-height: 100%; display: flex; flex-direction: column; }
+    .quiz-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 34px; }
+    .quiz-back { background: none; border: 0; color: var(--muted); font-size: 22px; cursor: pointer; padding: 4px 8px; }
+    .quiz-back[disabled] { visibility: hidden; }
+    .quiz-logo { font-family: var(--font-sans); font-size: 13px; letter-spacing: 2px; color: var(--ink-soft); text-transform: uppercase; }
+    .quiz-logo span { color: var(--gold); }
+    .quiz-progress { height: 5px; background: var(--parchment-dark); border-radius: 99px; margin: 14px 0 6px; overflow: hidden; }
+    .quiz-progress-bar { height: 100%; width: 0; background: linear-gradient(90deg, var(--gold), var(--gold-light)); transition: width .35s ease; }
+    .quiz-step-label { font-family: var(--font-sans); font-size: 12px; letter-spacing: 1.5px; color: var(--muted); text-align: center; text-transform: uppercase; }
+    .quiz-screen { display: none; animation: quizIn .35s ease; }
+    .quiz-screen.ativa { display: block; }
+    @keyframes quizIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .quiz-photo { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 18px; margin: 18px 0; box-shadow: 0 14px 34px rgba(15,10,6,.18); }
+    .quiz h2 { font-family: var(--font-serif); font-weight: 600; font-size: 30px; line-height: 1.2; text-align: center; margin: 18px 0 10px; color: var(--ink); }
+    .quiz h2 em { color: var(--gold); font-style: italic; }
+    .quiz-lead { text-align: center; color: var(--ink-soft); font-size: 18px; line-height: 1.55; margin-bottom: 18px; }
+    .quiz-list { list-style: none; background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; margin: 6px 0 20px; }
+    .quiz-list li { padding: 6px 0 6px 30px; position: relative; font-size: 17px; line-height: 1.45; }
+    .quiz-list li::before { content: '✓'; position: absolute; left: 0; top: 6px; width: 20px; height: 20px; border-radius: 50%; background: var(--gold); color: var(--white); font-size: 12px; display: flex; align-items: center; justify-content: center; font-family: sans-serif; }
+    .quiz-opts { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+    .quiz-opt { width: 100%; text-align: left; background: var(--white); border: 1.5px solid var(--border); border-radius: 14px; padding: 16px 18px; font-family: var(--font-body); font-size: 18px; line-height: 1.4; color: var(--ink); cursor: pointer; transition: border-color .2s, background .2s, transform .1s; display: flex; gap: 12px; align-items: center; }
+    .quiz-opt:hover { border-color: var(--gold); background: var(--mist); }
+    .quiz-opt:active { transform: scale(.99); }
+    .quiz-opt .ico { font-size: 22px; flex: 0 0 auto; }
+    .quiz-btn { display: block; width: 100%; border: 0; border-radius: 99px; padding: 18px 22px; background: var(--ink); color: var(--gold-pale); font-family: var(--font-sans); font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer; box-shadow: 0 10px 24px rgba(15,10,6,.22); margin-top: 8px; }
+    .quiz-btn:hover { background: var(--ink-mid); }
+    .quiz-note { text-align: center; font-size: 14px; color: var(--muted); margin-top: 10px; }
+    .quiz-skip { display: block; text-align: center; margin-top: 18px; font-size: 14px; color: var(--muted); text-decoration: underline; background: none; border: 0; cursor: pointer; font-family: var(--font-body); width: 100%; }
+    .quiz-analise { text-align: center; padding-top: 18vh; }
+    .quiz-spinner { width: 54px; height: 54px; border-radius: 50%; border: 4px solid var(--parchment-dark); border-top-color: var(--gold); margin: 0 auto 22px; animation: quizGira 1s linear infinite; }
+    @keyframes quizGira { to { transform: rotate(360deg); } }
+    .quiz-verso { font-family: var(--font-serif); font-style: italic; font-size: 22px; line-height: 1.45; color: var(--ink-soft); margin-top: 22px; }
+    .quiz-verso small { display: block; font-style: normal; font-family: var(--font-sans); font-size: 12px; letter-spacing: 1.5px; color: var(--gold); margin-top: 8px; }
+
+    /* ===== DEPOIMENTOS (quiz e página) ===== */
+    .dep-lista { display: flex; flex-direction: column; gap: 14px; margin: 14px 0 20px; }
+    .dep-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 18px; box-shadow: 0 6px 18px rgba(15,10,6,.06); text-align: left; }
+    .dep-head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+    .dep-avatar { width: 46px; height: 46px; border-radius: 50%; flex: 0 0 auto; display: flex; align-items: center; justify-content: center; font-family: var(--font-serif); font-weight: 600; font-size: 22px; color: var(--white); background: linear-gradient(135deg, var(--gold) 0%, var(--ink-soft) 100%); }
+    .dep-nome { font-family: var(--font-sans); font-size: 14px; letter-spacing: 1px; color: var(--ink); }
+    .dep-estrelas { color: var(--gold); font-size: 13px; letter-spacing: 2px; }
+    .dep-texto { font-size: 17px; line-height: 1.6; color: var(--ink-mid); }
+    .dep-produto { margin-top: 10px; font-size: 13px; color: var(--muted); font-family: var(--font-sans); letter-spacing: .5px; }
+    .dep-aviso { font-size: 14px; color: var(--muted); text-align: center; line-height: 1.5; }
+    .dep-section { padding: 90px 0; background: var(--mist); }
+    .dep-section .dep-lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 980px; margin: 36px auto 18px; }
+    @media (max-width: 768px) { .dep-section .dep-lista { grid-template-columns: 1fr; } .dep-section { padding: 64px 0; } }
+
+    /* Faixa "sua jornada está pronta" depois do quiz */
+    .jornada-pronta { background: var(--ink); color: var(--gold-pale); text-align: center; padding: 16px 20px; font-family: var(--font-serif); font-size: 20px; line-height: 1.45; }
+    .jornada-pronta[hidden] { display: none; }
+    .jornada-pronta strong { color: var(--white); font-weight: 600; }
   </style>
 </head>
 <body>
+
+  <!-- QUIZ DE ENTRADA (abre antes da página de venda; pular com ?direto=1) -->
+  <div class="quiz" id="quiz" aria-live="polite">
+    <div class="quiz-inner">
+      <div class="quiz-top">
+        <button type="button" class="quiz-back" id="quiz-voltar" aria-label="Voltar" disabled>←</button>
+        <div class="quiz-logo">Frei Miguel <span>Lucero</span></div>
+        <span style="width:38px"></span>
+      </div>
+      <div class="quiz-progress" id="quiz-progresso" hidden><div class="quiz-progress-bar" id="quiz-barra"></div></div>
+      <div class="quiz-step-label" id="quiz-passo"></div>
+
+      <!-- 0. Abertura -->
+      <section class="quiz-screen ativa" data-tela="0">
+        <img src="foto-oracao.jpg" alt="Frei Miguel Lucero em oração" class="quiz-photo">
+        <h2>Paz e bem. <em>Deus tem um caminho</em> para o seu momento.</h2>
+        <ul class="quiz-list">
+          <li><strong>21 dias</strong> de oração para voltar a respirar com Deus</li>
+          <li>Uma reflexão, uma passagem bíblica e uma oração para cada dia</li>
+          <li><strong>10 minutos</strong> por dia, no celular ou impresso</li>
+        </ul>
+        <p class="quiz-lead">Responda 4 perguntas e veja como começar a sua caminhada.</p>
+        <button type="button" class="quiz-btn" data-avancar>Descobrir minha jornada</button>
+        <p class="quiz-note">Leva menos de 1 minuto</p>
+      </section>
+
+      <!-- 1. Dor -->
+      <section class="quiz-screen" data-tela="1">
+        <h2>O que mais pesa no seu <em>coração</em> hoje?</h2>
+        <p class="quiz-lead">Responda com o coração. Não existe resposta errada.</p>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-resposta="cansaco"><span class="ico">😮‍💨</span>Um cansaço que o sono não cura</button>
+          <button type="button" class="quiz-opt" data-resposta="familia"><span class="ico">🏠</span>Minha família precisa de paz e de Deus no centro</button>
+          <button type="button" class="quiz-opt" data-resposta="ansiedade"><span class="ico">🌧️</span>Ansiedade e preocupação que não me deixam descansar</button>
+          <button type="button" class="quiz-opt" data-resposta="constancia"><span class="ico">🕊️</span>Quero voltar a rezar, mas não consigo manter a constância</button>
+        </div>
+      </section>
+
+      <!-- 2. Tempo -->
+      <section class="quiz-screen" data-tela="2">
+        <h2>Quanto tempo você consegue separar <em>por dia</em> para Deus?</h2>
+        <p class="quiz-lead">Cada dia do Diário leva cerca de 10 minutos.</p>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-resposta="5"><span class="ico">⏱️</span>Uns 5 minutos</button>
+          <button type="button" class="quiz-opt" data-resposta="10"><span class="ico">☕</span>Uns 10 minutos</button>
+          <button type="button" class="quiz-opt" data-resposta="15"><span class="ico">🌅</span>15 minutos ou mais</button>
+          <button type="button" class="quiz-opt" data-resposta="0"><span class="ico">🏃</span>Quase nada, minha rotina é muito corrida</button>
+        </div>
+      </section>
+
+      <!-- 3. Decisão -->
+      <section class="quiz-screen" data-tela="3">
+        <h2>Você quer começar uma caminhada <em>guiada</em> de 21 dias com Deus?</h2>
+        <p class="quiz-lead">Uma oração e uma reflexão para cada dia, no seu ritmo.</p>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-resposta="sim"><span class="ico">🙌</span>Sim, quero começar</button>
+          <button type="button" class="quiz-opt" data-resposta="pensando"><span class="ico">🤔</span>Ainda estou pensando</button>
+        </div>
+      </section>
+
+      <!-- 4. Oferta -->
+      <section class="quiz-screen" data-tela="4">
+        <h2>Se eu liberasse agora o <em>Diário do Despertar</em> com todos os bônus, você aceitaria?</h2>
+        <p class="quiz-lead">21 dias de oração + 365 Perguntas + Jornada de Cura + certificado de conclusão.</p>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-resposta="aceitaria"><span class="ico">👍</span>Aceitaria</button>
+          <button type="button" class="quiz-opt" data-resposta="nao"><span class="ico">👎</span>Não aceitaria</button>
+        </div>
+      </section>
+
+      <!-- 5. Depoimentos -->
+      <section class="quiz-screen" data-tela="5">
+        <h2>Quem já viveu a jornada <em>sentiu a diferença</em></h2>
+        <div class="dep-lista" data-depoimentos></div>
+        <button type="button" class="quiz-btn" data-avancar>Continuar</button>
+      </section>
+
+      <!-- 6. Analisando -->
+      <section class="quiz-screen quiz-analise" data-tela="6">
+        <div class="quiz-spinner" aria-hidden="true"></div>
+        <p class="quiz-lead">Preparando a sua jornada...</p>
+        <p class="quiz-verso">“Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.”<small>Mateus 11, 28</small></p>
+      </section>
+
+      <button type="button" class="quiz-skip" id="quiz-pular">Pular e ver o Diário</button>
+    </div>
+  </div>
+
+  <!-- Mensagem personalizada pelo quiz -->
+  <div class="jornada-pronta" id="jornada-pronta" hidden></div>
 
   <!-- TOPBAR -->
   <div class="topbar">
@@ -1883,6 +2034,22 @@
 
   -->
 
+  <!-- SECTION DEPOIMENTOS (os cards são preenchidos pelo script, a partir da lista DEPOIMENTOS) -->
+  <section class="dep-section" id="depoimentos">
+    <div class="container-wide">
+      <span class="eyebrow">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 40" class="cross-svg" aria-hidden="true" style="width: 8px; height: 12px;">
+          <rect x="9" y="0" width="6" height="40" rx="1"/>
+          <rect x="0" y="10" width="24" height="6" rx="1"/>
+        </svg>
+        Depoimentos
+      </span>
+      <h2 class="serif">Quem já viveu a jornada <em>sentiu a diferença</em></h2>
+      <div class="dep-lista" data-depoimentos></div>
+      <p class="dep-aviso">Depoimentos reais de leitores das nossas jornadas de oração. Abaixo de cada um está o material que a pessoa leu.</p>
+    </div>
+  </section>
+
   <!-- SECTION GUARANTEE -->
   <section class="guarantee-section">
     <div class="container">
@@ -2116,6 +2283,96 @@
         a.href = destino.toString();
       } catch (e) {}
     });
+  })();
+</script>
+<script>
+  // Depoimentos reais (texto como os leitores escreveram). O círculo mostra a inicial; não usar foto que não seja da pessoa.
+  var DEPOIMENTOS = [
+    { nome: 'Márcio', produto: '21 Dias de Oração para Transformar Sua Vida',
+      texto: 'Eu estava passando por uma fase em que minha fé estava meio esquecida por causa da correria do dia a dia. Comecei o desafio de 21 dias e foi uma experiência muito boa. As reflexões são simples, mas fazem a gente pensar bastante. Hoje estou conseguindo separar um tempinho do meu dia para conversar com Deus. Recomendo muito! 🙏❤️' },
+    { nome: 'Verônica', produto: 'Mulher de Fé: 30 Dias com Deus',
+      texto: 'Eu sempre tive vontade de criar o hábito de orar todos os dias, mas acabava deixando pra depois. Comecei a ler o Mulher de Fé e gostei muito da forma como tudo é explicado. Parece que cada reflexão chega na hora certa, sabe? ❤️ Estou aprendendo a tirar alguns minutos só pra mim e pra Deus. Tem feito muito bem pro meu coração. 🥹🙏' },
+    { nome: 'Carlos', produto: '21 Dias de Oração pela Família',
+      texto: 'Comecei o de 21 dias pela família porque a gente estava passando por uns momentos difíceis aqui em casa. Confesso que no início achei que não ia conseguir seguir todos os dias, mas as orações são simples e as mensagens fazem a gente refletir. Gostei principalmente das atitudes práticas, porque não fica só na leitura. Me ajudou a ter mais paciência e a olhar pra minha família com mais carinho. 🙏❤️' },
+    { nome: 'Ana', produto: 'Mulher de Fé + Diário de Oração e Gratidão',
+      texto: 'Eu estava precisando muito voltar a me aproximar de Deus, mas não sabia nem por onde começar. Gostei demais do devocional Mulher de Fé, principalmente porque as mensagens são fáceis de entender e as orações parecem conversar com o que a gente está vivendo. ❤️ O diário de gratidão também é uma ideia maravilhosa, faz a gente perceber tantas bênçãos que passam despercebidas na correria. 🥹🙏' }
+  ];
+
+  document.querySelectorAll('[data-depoimentos]').forEach(function (lista) {
+    DEPOIMENTOS.forEach(function (d) {
+      var card = document.createElement('div');
+      card.className = 'dep-card';
+      var head = document.createElement('div'); head.className = 'dep-head';
+      var av = document.createElement('div'); av.className = 'dep-avatar'; av.setAttribute('aria-hidden', 'true'); av.textContent = d.nome.charAt(0);
+      var info = document.createElement('div');
+      var nome = document.createElement('div'); nome.className = 'dep-nome'; nome.textContent = d.nome;
+      var est = document.createElement('div'); est.className = 'dep-estrelas'; est.textContent = '★★★★★';
+      info.appendChild(nome); info.appendChild(est);
+      head.appendChild(av); head.appendChild(info);
+      var p = document.createElement('p'); p.className = 'dep-texto'; p.textContent = '“' + d.texto + '”';
+      var prod = document.createElement('div'); prod.className = 'dep-produto'; prod.textContent = d.produto;
+      card.appendChild(head); card.appendChild(p); card.appendChild(prod);
+      lista.appendChild(card);
+    });
+  });
+
+  // Quiz de entrada: 4 perguntas, depoimentos, "preparando" e depois a página de venda.
+  (function () {
+    var quiz = document.getElementById('quiz');
+    var params = new URLSearchParams(location.search);
+    var jaFez = false;
+    try { jaFez = sessionStorage.getItem('quiz_frei') === 'feito'; } catch (e) {}
+    if (params.get('direto') === '1' || jaFez || location.hash) { quiz.hidden = true; return; }
+
+    document.body.classList.add('quiz-aberto');
+    var telas = quiz.querySelectorAll('.quiz-screen');
+    var barra = document.getElementById('quiz-barra');
+    var progresso = document.getElementById('quiz-progresso');
+    var passo = document.getElementById('quiz-passo');
+    var voltar = document.getElementById('quiz-voltar');
+    var atual = 0, historico = [], respostas = {};
+    var PERGUNTAS = 4;
+
+    var MENSAGENS = {
+      cansaco: 'Para o <strong>cansaço que o sono não cura</strong>, o Diário do Despertar foi feito para você.',
+      familia: 'Para colocar <strong>Deus no centro da sua família</strong>, comece pelos seus 21 dias.',
+      ansiedade: 'Para a <strong>ansiedade que não deixa descansar</strong>, 10 minutos por dia com Deus.',
+      constancia: 'Para <strong>voltar a rezar com constância</strong>, um dia de cada vez.'
+    };
+
+    function mostrar(n) {
+      telas.forEach(function (t) { t.classList.toggle('ativa', Number(t.dataset.tela) === n); });
+      atual = n;
+      var pergunta = n >= 1 && n <= PERGUNTAS;
+      progresso.hidden = !pergunta;
+      passo.textContent = pergunta ? 'Passo ' + n + ' de ' + PERGUNTAS : '';
+      barra.style.width = pergunta ? (n / PERGUNTAS * 100) + '%' : '0';
+      voltar.disabled = historico.length === 0 || n === 6;
+      document.getElementById('quiz-pular').hidden = n === 6;
+      quiz.scrollTop = 0;
+      if (n === 6) setTimeout(terminar, 2600);
+    }
+
+    function ir(n) { historico.push(atual); mostrar(n); }
+
+    function terminar() {
+      try { sessionStorage.setItem('quiz_frei', 'feito'); } catch (e) {}
+      var faixa = document.getElementById('jornada-pronta');
+      var msg = MENSAGENS[respostas[1]];
+      if (msg) { faixa.innerHTML = '🙏 Sua jornada está pronta. ' + msg; faixa.hidden = false; }
+      quiz.hidden = true;
+      document.body.classList.remove('quiz-aberto');
+      window.scrollTo(0, 0);
+    }
+
+    quiz.addEventListener('click', function (e) {
+      var opt = e.target.closest('.quiz-opt');
+      if (opt) { respostas[atual] = opt.dataset.resposta; ir(atual + 1); return; }
+      if (e.target.closest('[data-avancar]')) ir(atual + 1);
+    });
+    voltar.addEventListener('click', function () { if (historico.length) mostrar(historico.pop()); });
+    document.getElementById('quiz-pular').addEventListener('click', function () { respostas = {}; terminar(); });
+    mostrar(0);
   })();
 </script>
 </body>
