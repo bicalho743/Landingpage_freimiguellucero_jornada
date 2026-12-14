@@ -11,6 +11,15 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - Contato público: `freimiguel@gmail.com` (desde 20/11/2026; antes era corujalabs.dev@gmail.com).
 
 ## Onde paramos (14/12/2026)
+- **Esteira de produtos (14/12), venda orgânica:** principal "Diário do Despertar" (Kiwify, ainda com o nome "Caminhando com
+  Deus — Uma Jornada de Cura", checkout `CmDZNfS`) baixou de R$ 49,90 para **R$ 19,90** (Diário + certificado). No checkout,
+  3 order bumps: **Jornada de Cura com Deus R$ 9,90** e **365 Perguntas de Deus R$ 9,90** (produtos novos criados em 14/12,
+  cada um com área de membros e o PDF) e **Orações de Batalha R$ 6,90** (já existia). A página mostra o Diário a R$ 19,90
+  ("De R$ 62") e os 3 extras como "adicione no pagamento"; termos.html atualizado.
+  **Falta decidir (Solano):** a área de membros do principal ainda tem os módulos "Jornada de Cura" e "365 Perguntas", então
+  quem compra só o principal recebe os dois de graça. Há 1 compradora antiga: apagar os módulos tira dela o que já pagou
+  (dá para dar acesso a ela nos 2 produtos novos antes). Ideias de próximo degrau: upsell após a compra (ex.: orações pela
+  família / diário de gratidão, inspirados no Jornada com Deus).
 - **Quiz no ar (14/12):** a `index.html` abre com um quiz de 4 passos (dor, tempo, decisão, oferta), depois os depoimentos,
   "Preparando a sua jornada" e a página de venda com uma faixa personalizada pela resposta 1. Modelo: jornadacomdeus.pages.dev
   (produto "Jornada com Deus", do Solano). Pular o quiz: `?direto=1` ou link com `#`; quem já fez não vê de novo na mesma aba.

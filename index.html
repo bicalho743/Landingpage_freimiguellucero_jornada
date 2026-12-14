@@ -1537,7 +1537,10 @@
     .jornada-pronta { background: var(--ink); color: var(--gold-pale); text-align: center; padding: 16px 20px; font-family: var(--font-serif); font-size: 20px; line-height: 1.45; }
     .jornada-pronta[hidden] { display: none; }
     .jornada-pronta strong { color: var(--white); font-weight: 600; }
-  </style>
+      .extras-title { text-align: center; margin: 56px auto 8px; font-size: 1.5rem; max-width: 640px; }
+    .extras-lead { text-align: center; opacity: .75; margin: 0 auto 24px; max-width: 560px; }
+    .extras-grid .receive-value { font-weight: 700; }
+</style>
 </head>
 <body>
 
@@ -1602,8 +1605,8 @@
 
       <!-- 4. Oferta -->
       <section class="quiz-screen" data-tela="4">
-        <h2>Se eu liberasse agora o <em>Diário do Despertar</em> com todos os bônus, você aceitaria?</h2>
-        <p class="quiz-lead">21 dias de oração + 365 Perguntas + Jornada de Cura + certificado de conclusão.</p>
+        <h2>Se eu liberasse agora o <em>Diário do Despertar</em> por menos de R$ 1 por dia, você aceitaria?</h2>
+        <p class="quiz-lead">21 dias de oração + certificado de conclusão, por R$ 19,90.</p>
         <div class="quiz-opts">
           <button type="button" class="quiz-opt" data-resposta="aceitaria"><span class="ico">👍</span>Aceitaria</button>
           <button type="button" class="quiz-opt" data-resposta="nao"><span class="ico">👎</span>Não aceitaria</button>
@@ -1673,9 +1676,9 @@
         <a href="#checkout" class="btn-main">Quero meus 21 dias</a>
 
         <div class="hero-price-center">
-          <span class="price-was-center">R$ 97</span>
+          <span class="price-was-center">R$ 62</span>
           <div class="price-now-center">
-            R$ 49<span class="cents">,90</span>
+            R$ 19<span class="cents">,90</span>
           </div>
         </div>
 
@@ -1875,7 +1878,7 @@
         </svg>
         O Conteúdo
       </span>
-      <h2 class="serif">Tudo o que você recebe no seu <em>Combo do Despertar</em></h2>
+      <h2 class="serif">Tudo o que você recebe no <em>Diário do Despertar</em></h2>
 
       <div class="receive-grid">
         <!-- Item 1 -->
@@ -1888,32 +1891,12 @@
           <span class="receive-value">Valor Individual: R$ 47,00</span>
         </div>
 
-        <!-- Item 2 -->
-        <div class="receive-item">
-          <span class="receive-icon">✍️</span>
-          <h3 class="receive-title">Ebook: 365 Perguntas</h3>
-          <p class="receive-desc">
-            BÔNUS EXCLUSIVO: Um ano inteiro de perguntas e orações diárias divididas em 12 temas mensais para sacudir o automático da alma no seu cotidiano.
-          </p>
-          <span class="receive-value">Valor Individual: R$ 37,00</span>
-        </div>
-
-        <!-- Item 3 -->
-        <div class="receive-item">
-          <span class="receive-icon">🙏</span>
-          <h3 class="receive-title">Ebook: Jornada de Cura</h3>
-          <p class="receive-desc">
-            BÔNUS EXCLUSIVO: Guia prático de orações, meditações e reflexões bíblicas focadas no alívio da ansiedade e restauração das feridas do passado.
-          </p>
-          <span class="receive-value">Valor Individual: R$ 29,00</span>
-        </div>
-
         <!-- Item 4 -->
         <div class="receive-item">
           <span class="receive-icon">📜</span>
           <h3 class="receive-title">Certificado Oficial</h3>
           <p class="receive-desc">
-            BÔNUS EXCLUSIVO: Um documento digital personalizado de conclusão da sua jornada de 21 dias com Deus, para consolidar o seu compromisso.
+            BÔNUS: Um documento digital personalizado de conclusão da sua jornada de 21 dias com Deus, para consolidar o seu compromisso.
           </p>
           <span class="receive-value">Valor Individual: R$ 15,00</span>
         </div>
@@ -1921,11 +1904,34 @@
 
       <!-- VALUE BOX -->
       <div class="value-box">
-        <div class="value-total">Valor Total do Combo + Bônus: R$ 128,00</div>
+        <div class="value-total">Valor do Diário + Certificado: R$ 62,00</div>
         <div class="value-today">
-          R$ 49<sup>,90</sup>
+          R$ 19<sup>,90</sup>
         </div>
-        <div class="value-label">Acesso Vitalício · Sem Assinaturas · Download Imediato</div>
+        <div class="value-label">Menos de R$ 1 por dia · Sem Assinaturas · Download Imediato</div>
+      </div>
+
+      <h3 class="serif extras-title">Quer continuar depois dos 21 dias? <em>Adicione no pagamento</em></h3>
+      <p class="extras-lead">Opcional. Na tela de pagamento você marca o que quiser levar junto.</p>
+      <div class="receive-grid extras-grid">
+        <div class="receive-item">
+          <span class="receive-icon">✍️</span>
+          <h3 class="receive-title">365 Perguntas de Deus</h3>
+          <p class="receive-desc">Um ano inteiro de perguntas e orações diárias, em 12 temas mensais, para a alma não voltar ao automático.</p>
+          <span class="receive-value">+ R$ 9,90</span>
+        </div>
+        <div class="receive-item">
+          <span class="receive-icon">🙏</span>
+          <h3 class="receive-title">Jornada de Cura com Deus</h3>
+          <p class="receive-desc">Orações, meditações e reflexões bíblicas para entregar a ansiedade e as feridas do passado.</p>
+          <span class="receive-value">+ R$ 9,90</span>
+        </div>
+        <div class="receive-item">
+          <span class="receive-icon">🛡️</span>
+          <h3 class="receive-title">Orações de Batalha</h3>
+          <p class="receive-desc">Orações de proteção, intercessão e cura para os dias difíceis.</p>
+          <span class="receive-value">+ R$ 6,90</span>
+        </div>
       </div>
     </div>
   </section>
@@ -2079,11 +2085,11 @@
         <!-- Q1 -->
         <div class="faq-item">
           <div class="faq-q">
-            Como eu recebo o meu Diário do Despertar e os bônus?
+            Como eu recebo o meu Diário do Despertar?
             <span class="faq-icon">+</span>
           </div>
           <div class="faq-a">
-            O envio é imediato. Assim que o seu pagamento for processado (seja por Pix ou cartão), você receberá um e-mail com os links para download direto dos arquivos em formato PDF (o diário principal, o livro de 365 perguntas, o guia de cura e o certificado).
+            O envio é imediato. Assim que o seu pagamento for processado (seja por Pix ou cartão), você receberá um e-mail com os links para download direto dos arquivos em formato PDF (o diário e o certificado, mais os materiais extras que você marcar no pagamento).
           </div>
         </div>
 
@@ -2132,7 +2138,7 @@
       </p>
       
       <a href="https://pay.kiwify.com.br/CmDZNfS" class="btn-main">Quero começar hoje</a>
-      <p class="checkout-note">No pagamento, o pacote aparece como <strong>“Caminhando com Deus — Uma Jornada de Cura”</strong>: é o Diário do Despertar com todos os bônus.</p>
+      <p class="checkout-note">No pagamento, o pacote aparece como <strong>“Caminhando com Deus — Uma Jornada de Cura”</strong>: é o Diário do Despertar.</p>
       
       <div class="final-meta">
         Garantia de 7 dias · Pagamento Seguro via Kiwify · Acesso Vitalício
