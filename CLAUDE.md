@@ -12,14 +12,22 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 
 ## Onde paramos (14/12/2026)
 - **Esteira de produtos (14/12), venda orgânica:** principal "Diário do Despertar" (Kiwify, ainda com o nome "Caminhando com
-  Deus — Uma Jornada de Cura", checkout `CmDZNfS`) baixou de R$ 49,90 para **R$ 19,90** (Diário + certificado). No checkout,
-  3 order bumps: **Jornada de Cura com Deus R$ 9,90** e **365 Perguntas de Deus R$ 9,90** (produtos novos criados em 14/12,
-  cada um com área de membros e o PDF) e **Orações de Batalha R$ 6,90** (já existia). A página mostra o Diário a R$ 19,90
-  ("De R$ 62") e os 3 extras como "adicione no pagamento"; termos.html atualizado.
-  **Falta decidir (Solano):** a área de membros do principal ainda tem os módulos "Jornada de Cura" e "365 Perguntas", então
-  quem compra só o principal recebe os dois de graça. Há 1 compradora antiga: apagar os módulos tira dela o que já pagou
-  (dá para dar acesso a ela nos 2 produtos novos antes). Ideias de próximo degrau: upsell após a compra (ex.: orações pela
-  família / diário de gratidão, inspirados no Jornada com Deus).
+  Deus — Uma Jornada de Cura", checkout `CmDZNfS`) a **R$ 19,90** (Diário + certificado). No checkout, **5 order bumps (o
+  máximo)**: 21 Dias pela Prosperidade R$ 9,90, Orações pela Família R$ 9,90, Jornada de Cura com Deus R$ 9,90,
+  365 Perguntas de Deus R$ 9,90 e Orações de Batalha R$ 6,90. Cada extra é um produto separado com área de membros própria.
+  A página mostra os 5 extras ("adicione no pagamento") e um quadro "Tudo junto" (R$ 66,40); termos.html atualizado.
+  Os módulos Jornada de Cura e 365 **foram tirados** da área do principal (a compradora antiga era teste).
+- **Produtos novos (14/12):** "Orações pela Família" (30 orações) e "21 Dias pela Prosperidade" (21 dias com "atitude do
+  dia"; não promete dinheiro), escritos do zero tomando como modelo os ebooks do "frei da paz" que o Solano mandou
+  (não copiados). O texto-fonte e o gerador de PDF ficam fora deste repositório, em
+  `Landingpage_freimiguel_jornada/Produtos/Frei Miguel Lucero/fonte/` (`familia.py`, `prosperidade.py`, `gerar.py`,
+  `imagens.py` para capas/banner/logo). Os PDFs pagos não entram aqui (repositório público).
+  Ideia futura de produto: "Mulher de Fé — 30 dias" (também estava entre os ebooks de referência).
+- **Áreas de membros bonitas (14/12):** as 6 áreas (Diário, Família, Prosperidade, 365, Cura, Batalha) estão no tipo
+  "Completa", com cor marrom, logo "Frei Miguel Lucero" com o tau, banner do Frei ("Bem-vindo à sua jornada"), capa própria
+  em cada módulo e menu com Instagram (@freimiguellucero) e Suporte (freimiguel@gmail.com). No Diário, o curso virou
+  "Diário do Despertar — 21 dias" e o certificado ganhou capa. Cada área mostra só o produto comprado (não juntar cursos
+  na área do Diário: quem compra só o Diário receberia os extras de graça).
 - **Quiz no ar (14/12):** a `index.html` abre com um quiz de 4 passos (dor, tempo, decisão, oferta), depois os depoimentos,
   "Preparando a sua jornada" e a página de venda com uma faixa personalizada pela resposta 1. Modelo: jornadacomdeus.pages.dev
   (produto "Jornada com Deus", do Solano). Pular o quiz: `?direto=1` ou link com `#`; quem já fez não vê de novo na mesma aba.
