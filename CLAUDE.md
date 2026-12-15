@@ -11,8 +11,8 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - Contato público: `freimiguel@gmail.com` (desde 20/11/2026; antes era corujalabs.dev@gmail.com).
 
 ## Onde paramos (14/12/2026)
-- **Esteira de produtos (14/12), venda orgânica:** principal "Diário do Despertar" (Kiwify, ainda com o nome "Caminhando com
-  Deus — Uma Jornada de Cura", checkout `CmDZNfS`) a **R$ 19,90** (Diário + certificado). No checkout, **5 order bumps (o
+- **Esteira de produtos (14/12), venda orgânica:** principal "Diário do Despertar" (Kiwify, checkout `CmDZNfS`; renomeado em 14/12 para
+  "Diário do Despertar — 21 dias com Deus", com descrição e capa novas) a **R$ 19,90** (Diário + certificado). No checkout, **5 order bumps (o
   máximo)**: 21 Dias pela Prosperidade R$ 9,90, Orações pela Família R$ 9,90, Jornada de Cura com Deus R$ 9,90,
   365 Perguntas de Deus R$ 9,90 e Orações de Batalha R$ 6,90. Cada extra é um produto separado com área de membros própria.
   A página mostra os 5 extras ("adicione no pagamento") e um quadro "Tudo junto" (R$ 66,40); termos.html atualizado.
@@ -40,9 +40,8 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - **Confirmar** que `freimiguel@gmail.com` é uma caixa do Solano (mandar um e-mail de teste): ele aparece no pedido de reembolso dos termos.
 - **Pendente (do Portfólio do Hub):** os PDFs pagos continuam no histórico deste repositório público; tornar o
   repositório privado (o GitHub Pages grátis exige repositório público: avaliar outra hospedagem) ou limpar o histórico.
-- **Decidido (30/11):** o nome oficial é **"Diário do Despertar"**. A landing já usa esse nome.
-  **Falta o Solano** renomear o produto na Kiwify (hoje "Caminhando com Deus — Uma Jornada de Cura"). Depois disso, apagar
-  o aviso sobre o nome do checkout em `index.html` (classe `checkout-note`) e em `termos.html` (seção 1).
+- **Decidido (30/11):** o nome oficial é **"Diário do Despertar"**. A landing, a Kiwify (conta da
+  Tâmara, no "Browser 2" do Chrome) e o checkout já usam esse nome (14/12); o aviso do nome antigo saiu da página e dos termos.
 - **App do Frei (em estudo, 04/12):** o Solano quer transformar o **Agenda MEI** (`com.agendamei.app`, já na Play, sem vendas)
   no app do Frei. Nada foi alterado no Agenda MEI ainda. Referência de oferta: devocionalmariano.com.br.
 - **Regras do Frei afrouxadas (04/12)** na pasta `Frei Miguel Bot` (só commit local, sem repositório no GitHub): venda, emoção e
