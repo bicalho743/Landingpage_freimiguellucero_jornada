@@ -36,9 +36,14 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - **Depoimentos (14/12):** 4 depoimentos reais de leitores do Jornada com Deus (Márcio, Verônica, Carlos, Ana), no quiz e na
   seção `#depoimentos`, cada um com o nome do material que leu (lista `DEPOIMENTOS` no fim da `index.html`). Círculo com a
   inicial no lugar de foto: não usar rosto gerado por IA para pessoa real.
-- **Próximo:** levar ao Diário do Despertar o que o Jornada com Deus tem e o Frei não (atitude prática por dia, orações pela
-  família, diário de gratidão, guia "momento a sós"). A área de membros do Jornada pede login no Chrome.
-  Pedido "cadastrar no perfil da Tâmara": esclarecer com o Solano.
+- **Diário versão 2 (15/12):** o PDF do Diário ganhou o guia "O seu momento a sós com Deus" (2 páginas), uma **atitude do
+  dia** (com "☐ Fiz hoje") e um espaço **"Hoje eu agradeço por"** em cada um dos 21 dias, mais linhas para escrever (74 páginas).
+  O texto original dos 21 dias foi mantido. Fonte: `Landingpage_freimiguel_jornada/Produtos/Frei Miguel Lucero/fonte/`
+  (`diario_dias.py` com os 21 dias, `diario.py` com o resto, gerar com `python gerar.py diario`). Na área de membros do Diário,
+  o PDF antigo (`Sinais_De_Deus_Diario_Do_Despertar_21_Dias.pdf`, guardado na pasta Produtos) foi trocado pelo novo. A página de
+  venda conta as novidades. (As orações pela família já são o extra "Orações pela Família".)
+- **Order bump da Batalha (15/12):** a descrição deixou de ser "Adicionar a compra" e passou a dizer o que são as 12 orações.
+- Pedido antigo "cadastrar no perfil da Tâmara": esclarecer com o Solano.
 - **Histórico limpo (14/12):** os PDFs pagos foram apagados de todo o histórico (git filter-repo + push forçado).
   Cópia do histórico antigo ficou em `scratchpad/backup-landing.git` (temporária). O GitHub ainda serve um PDF antigo
   para quem tiver o código exato de um commit velho; para sumir de vez, pedir ao Suporte do GitHub ("remove cached views")
