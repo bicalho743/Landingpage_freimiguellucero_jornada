@@ -72,6 +72,12 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   **15/12:** "amém", "deus", "fé" e "oração" saíram das palavras-chave (quase todo mundo comenta amém). Todo vídeo do Frei
   tem que terminar pedindo "comenta DIÁRIO" (fala, legenda e texto na tela). Finais prontos em
   `13-FREI MIGUEL/CTA-videos-Frei.md` (fora deste repositório).
+  **Mais duas automações (15/12), LIVE:** "Produtos do Frei — comentário FAMÍLIA → Diário do Despertar" (família/familia) e
+  "... PROSPERIDADE → Diário do Despertar" (prosperidade). Decidido pelo Solano: **todas levam à página do Diário**
+  (não ao checkout avulso do extra); o direct fala do tema e oferece o extra como complemento; o link muda só a etiqueta
+  `utm_campaign=familia`/`prosperidade`. Por enquanto as três estão presas ao mesmo post (o mais recente); a cada vídeo novo,
+  pôr o gatilho na automação da palavra que o vídeo pede. Checkouts avulsos (não usar no ManyChat): Família `mSp5JZp`,
+  Prosperidade `DzuV6Hc`. Ao digitar no ManyChat, a 1ª letra às vezes some: conferir.
 - **Afiliado Mercado Livre (05/12):** 4 Stories de Natal escritos para o "Meu Diário de Oração 2027 + terço" (R$ 139,
   ~16% de comissão). Não mandar link de afiliado por DM (regra de canais públicos).
 
