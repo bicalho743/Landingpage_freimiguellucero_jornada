@@ -11,7 +11,7 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - Contato público: **`freimiguellucero@gmail.com`**, o e-mail da conta do Frei (corrigido em 14/12; de 20/11 a 14/12 a página
   mostrava `freimiguel@gmail.com`, que não é a caixa do Frei; antes disso era corujalabs.dev@gmail.com).
 
-## Onde paramos (14/12/2026)
+## Onde paramos (15/12/2026)
 - **Esteira de produtos (14/12), venda orgânica:** principal "Diário do Despertar" (Kiwify, checkout `CmDZNfS`; renomeado em 14/12 para
   "Diário do Despertar — 21 dias com Deus", com descrição e capa novas) a **R$ 19,90** (Diário + certificado). No checkout, **5 order bumps (o
   máximo)**: 21 Dias pela Prosperidade R$ 9,90, Orações pela Família R$ 9,90, Jornada de Cura com Deus R$ 9,90,
@@ -63,12 +63,15 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   **Duas automações rodando (14/12):** (1) **afiliado**: "Diga 'Oi' para seus novos seguidores" (novo seguidor → oração →
   "Sim, lembrei" → link `meli.la/1Y78rJp`) e "LIVRO no Story" (mesmo caminho, quando respondem "livro" num Story);
   (2) **produtos do Frei**: "Produtos do Frei — comentário → Diário do Despertar" (era o rascunho "NÃO LIGAR"; ligada em
-  14/12). Quem comenta deus/fé/amém/oração/diário no post escolhido recebe no direct o convite com botão para
+  14/12). Quem comenta **DIÁRIO** (ou "diario") no post escolhido recebe no direct o convite com botão para
   `freimiguellucero.com.br/?utm_source=instagram&utm_medium=dm&utm_campaign=diario&utm_content=comentario` e uma resposta
   pública no comentário. O link do botão estava quebrado ("ttps://"), foi corrigido.
   **Plano grátis:** o gatilho de comentário só vale para **um post específico** ("todos os posts" é pago). Para cada vídeo
   novo: abrir a automação → "+ Novo Gatilho" → escolher o post e uma palavra própria (ex.: DIÁRIO, PAZ, FAMÍLIA). Os números
   por gatilho mostram qual vídeo trouxe mais gente. Analisar ~21/12.
+  **15/12:** "amém", "deus", "fé" e "oração" saíram das palavras-chave (quase todo mundo comenta amém). Todo vídeo do Frei
+  tem que terminar pedindo "comenta DIÁRIO" (fala, legenda e texto na tela). Finais prontos em
+  `13-FREI MIGUEL/CTA-videos-Frei.md` (fora deste repositório).
 - **Afiliado Mercado Livre (05/12):** 4 Stories de Natal escritos para o "Meu Diário de Oração 2027 + terço" (R$ 139,
   ~16% de comissão). Não mandar link de afiliado por DM (regra de canais públicos).
 
