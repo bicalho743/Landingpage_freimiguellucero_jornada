@@ -25,7 +25,8 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   Ideia futura de produto: "Mulher de Fé — 30 dias" (também estava entre os ebooks de referência).
 - **Áreas de membros bonitas (14/12):** as 6 áreas (Diário, Família, Prosperidade, 365, Cura, Batalha) estão no tipo
   "Completa", com cor marrom, logo "Frei Miguel Lucero" com o tau, banner do Frei ("Bem-vindo à sua jornada"), capa própria
-  em cada módulo e menu com Instagram (@freimiguellucero) e Suporte (freimiguel@gmail.com). No Diário, o curso virou
+  em cada módulo e menu com Instagram (@freimiguellucero) e Suporte (freimiguel@gmail.com). A seção "Continuar
+  assistindo" (mostrava o exemplo "Minha primeira aula") foi tirada das 6 áreas; o PDF da Batalha virou "Orações de Batalha — PDF". No Diário, o curso virou
   "Diário do Despertar — 21 dias" e o certificado ganhou capa. Cada área mostra só o produto comprado (não juntar cursos
   na área do Diário: quem compra só o Diário receberia os extras de graça).
 - **Quiz no ar (14/12):** a `index.html` abre com um quiz de 4 passos (dor, tempo, decisão, oferta), depois os depoimentos,
@@ -38,8 +39,10 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   família, diário de gratidão, guia "momento a sós"). A área de membros do Jornada pede login no Chrome.
   Pedido "cadastrar no perfil da Tâmara": esclarecer com o Solano.
 - **Confirmar** que `freimiguel@gmail.com` é uma caixa do Solano (mandar um e-mail de teste): ele aparece no pedido de reembolso dos termos.
-- **Pendente (do Portfólio do Hub):** os PDFs pagos continuam no histórico deste repositório público; tornar o
-  repositório privado (o GitHub Pages grátis exige repositório público: avaliar outra hospedagem) ou limpar o histórico.
+- **Histórico limpo (14/12):** os PDFs pagos foram apagados de todo o histórico (git filter-repo + push forçado).
+  Cópia do histórico antigo ficou em `scratchpad/backup-landing.git` (temporária). O GitHub ainda serve um PDF antigo
+  para quem tiver o código exato de um commit velho; para sumir de vez, pedir ao Suporte do GitHub ("remove cached views")
+  ou recriar o repositório. Nunca mais pôr PDF pago neste repositório.
 - **Decidido (30/11):** o nome oficial é **"Diário do Despertar"**. A landing, a Kiwify (conta da
   Tâmara, no "Browser 2" do Chrome) e o checkout já usam esse nome (14/12); o aviso do nome antigo saiu da página e dos termos.
 - **App do Frei (em estudo, 04/12):** o Solano quer transformar o **Agenda MEI** (`com.agendamei.app`, já na Play, sem vendas)
@@ -53,6 +56,10 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   **Editada em 07/12:** o gatilho agora vai direto à mensagem com saudação + oração ("Responder de forma privada"),
   sem o botão "Vamos rezar?". A mensagem antiga "#4" ficou solta no fluxo. Comparar o funil em ~14/12. O link de afiliado
   em DM pode ferir a regra de canais públicos do Mercado Livre; **o Solano decidiu manter (07/12)**.
+  **Comparação (14/12, 294 execuções):** a mensagem antiga com botão "Vamos rezar?" teve 27,6% de abertura e 6,2% de clique;
+  a mensagem nova com a oração direto tem 33,7% de abertura e 8,6% de clique. Dos 25 que clicaram "Sim, lembrei", 96% abriram
+  a mensagem de Natal e 36% (9 pessoas) clicaram no link de presentes (eram 2). A mudança funcionou. O ManyChat está logado
+  no **"Browser 3"** do Chrome (o Browser 1 e o 2 estão deslogados).
 - **Afiliado Mercado Livre (05/12):** 4 Stories de Natal escritos para o "Meu Diário de Oração 2027 + terço" (R$ 139,
   ~16% de comissão). Não mandar link de afiliado por DM (regra de canais públicos).
 
