@@ -8,7 +8,8 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - **Tipo:** site estático (`index.html`, `privacidade.html`, `termos.html` e fotos). Publicado pelo GitHub Pages a partir
   da `main`, domínio `freimiguellucero.com.br` (arquivo `CNAME`).
 - Vendas pela Kiwify (o checkout identifica o produtor). Não é app: Expo, Codemagic, RevenueCat e lojas não se aplicam.
-- Contato público: `freimiguel@gmail.com` (desde 20/11/2026; antes era corujalabs.dev@gmail.com).
+- Contato público: **`freimiguellucero@gmail.com`**, o e-mail da conta do Frei (corrigido em 14/12; de 20/11 a 14/12 a página
+  mostrava `freimiguel@gmail.com`, que não é a caixa do Frei; antes disso era corujalabs.dev@gmail.com).
 
 ## Onde paramos (14/12/2026)
 - **Esteira de produtos (14/12), venda orgânica:** principal "Diário do Despertar" (Kiwify, checkout `CmDZNfS`; renomeado em 14/12 para
@@ -25,7 +26,7 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   Ideia futura de produto: "Mulher de Fé — 30 dias" (também estava entre os ebooks de referência).
 - **Áreas de membros bonitas (14/12):** as 6 áreas (Diário, Família, Prosperidade, 365, Cura, Batalha) estão no tipo
   "Completa", com cor marrom, logo "Frei Miguel Lucero" com o tau, banner do Frei ("Bem-vindo à sua jornada"), capa própria
-  em cada módulo e menu com Instagram (@freimiguellucero) e Suporte (freimiguel@gmail.com). A seção "Continuar
+  em cada módulo e menu com Instagram (@freimiguellucero) e Suporte (freimiguellucero@gmail.com). A seção "Continuar
   assistindo" (mostrava o exemplo "Minha primeira aula") foi tirada das 6 áreas; o PDF da Batalha virou "Orações de Batalha — PDF". No Diário, o curso virou
   "Diário do Despertar — 21 dias" e o certificado ganhou capa. Cada área mostra só o produto comprado (não juntar cursos
   na área do Diário: quem compra só o Diário receberia os extras de graça).
@@ -38,7 +39,6 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - **Próximo:** levar ao Diário do Despertar o que o Jornada com Deus tem e o Frei não (atitude prática por dia, orações pela
   família, diário de gratidão, guia "momento a sós"). A área de membros do Jornada pede login no Chrome.
   Pedido "cadastrar no perfil da Tâmara": esclarecer com o Solano.
-- **Confirmar** que `freimiguel@gmail.com` é uma caixa do Solano (mandar um e-mail de teste): ele aparece no pedido de reembolso dos termos.
 - **Histórico limpo (14/12):** os PDFs pagos foram apagados de todo o histórico (git filter-repo + push forçado).
   Cópia do histórico antigo ficou em `scratchpad/backup-landing.git` (temporária). O GitHub ainda serve um PDF antigo
   para quem tiver o código exato de um commit velho; para sumir de vez, pedir ao Suporte do GitHub ("remove cached views")
