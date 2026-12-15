@@ -1523,6 +1523,7 @@
     .dep-lista { display: flex; flex-direction: column; gap: 14px; margin: 14px 0 20px; }
     .dep-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 18px; box-shadow: 0 6px 18px rgba(15,10,6,.06); text-align: left; }
     .dep-head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+    .dep-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
     .dep-avatar { width: 46px; height: 46px; border-radius: 50%; flex: 0 0 auto; display: flex; align-items: center; justify-content: center; font-family: var(--font-serif); font-weight: 600; font-size: 22px; color: var(--white); background: linear-gradient(135deg, var(--gold) 0%, var(--ink-soft) 100%); }
     .dep-nome { font-family: var(--font-sans); font-size: 14px; letter-spacing: 1px; color: var(--ink); }
     .dep-estrelas { color: var(--gold); font-size: 13px; letter-spacing: 2px; }
@@ -2309,15 +2310,15 @@
   })();
 </script>
 <script>
-  // Depoimentos reais (texto como os leitores escreveram). O círculo mostra a inicial; não usar foto que não seja da pessoa.
+  // Depoimentos reais (texto como os leitores escreveram). Foto da pessoa (decisão da dona, 15/12/2026).
   var DEPOIMENTOS = [
-    { nome: 'Márcio', produto: '21 Dias de Oração para Transformar Sua Vida',
+    { nome: 'Márcio', foto: 'img/depo-marcio.webp', produto: '21 Dias de Oração para Transformar Sua Vida',
       texto: 'Eu estava passando por uma fase em que minha fé estava meio esquecida por causa da correria do dia a dia. Comecei o desafio de 21 dias e foi uma experiência muito boa. As reflexões são simples, mas fazem a gente pensar bastante. Hoje estou conseguindo separar um tempinho do meu dia para conversar com Deus. Recomendo muito! 🙏❤️' },
-    { nome: 'Verônica', produto: 'Mulher de Fé: 30 Dias com Deus',
+    { nome: 'Verônica', foto: 'img/depo-veronica.webp', produto: 'Mulher de Fé: 30 Dias com Deus',
       texto: 'Eu sempre tive vontade de criar o hábito de orar todos os dias, mas acabava deixando pra depois. Comecei a ler o Mulher de Fé e gostei muito da forma como tudo é explicado. Parece que cada reflexão chega na hora certa, sabe? ❤️ Estou aprendendo a tirar alguns minutos só pra mim e pra Deus. Tem feito muito bem pro meu coração. 🥹🙏' },
-    { nome: 'Carlos', produto: '21 Dias de Oração pela Família',
+    { nome: 'Carlos', foto: 'img/depo-carlos.webp', produto: '21 Dias de Oração pela Família',
       texto: 'Comecei o de 21 dias pela família porque a gente estava passando por uns momentos difíceis aqui em casa. Confesso que no início achei que não ia conseguir seguir todos os dias, mas as orações são simples e as mensagens fazem a gente refletir. Gostei principalmente das atitudes práticas, porque não fica só na leitura. Me ajudou a ter mais paciência e a olhar pra minha família com mais carinho. 🙏❤️' },
-    { nome: 'Ana', produto: 'Mulher de Fé + Diário de Oração e Gratidão',
+    { nome: 'Ana', foto: 'img/depo-ana.webp', produto: 'Mulher de Fé + Diário de Oração e Gratidão',
       texto: 'Eu estava precisando muito voltar a me aproximar de Deus, mas não sabia nem por onde começar. Gostei demais do devocional Mulher de Fé, principalmente porque as mensagens são fáceis de entender e as orações parecem conversar com o que a gente está vivendo. ❤️ O diário de gratidão também é uma ideia maravilhosa, faz a gente perceber tantas bênçãos que passam despercebidas na correria. 🥹🙏' }
   ];
 
@@ -2326,7 +2327,14 @@
       var card = document.createElement('div');
       card.className = 'dep-card';
       var head = document.createElement('div'); head.className = 'dep-head';
-      var av = document.createElement('div'); av.className = 'dep-avatar'; av.setAttribute('aria-hidden', 'true'); av.textContent = d.nome.charAt(0);
+      var av = document.createElement('div'); av.className = 'dep-avatar'; av.textContent = d.nome.charAt(0);
+      if (d.foto) {
+        // Foto redonda no lugar da inicial; se a imagem falhar, volta a inicial.
+        var img = document.createElement('img'); img.src = d.foto; img.alt = 'Foto de ' + d.nome;
+        img.width = 46; img.height = 46; img.loading = 'lazy';
+        img.onerror = function () { av.textContent = d.nome.charAt(0); };
+        av.textContent = ''; av.appendChild(img);
+      } else { av.setAttribute('aria-hidden', 'true'); }
       var info = document.createElement('div');
       var nome = document.createElement('div'); nome.className = 'dep-nome'; nome.textContent = d.nome;
       var est = document.createElement('div'); est.className = 'dep-estrelas'; est.textContent = '★★★★★';

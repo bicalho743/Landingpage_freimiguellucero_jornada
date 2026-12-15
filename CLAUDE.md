@@ -34,8 +34,10 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   "Preparando a sua jornada" e a página de venda com uma faixa personalizada pela resposta 1. Modelo: jornadacomdeus.pages.dev
   (produto "Jornada com Deus", do Solano). Pular o quiz: `?direto=1` ou link com `#`; quem já fez não vê de novo na mesma aba.
 - **Depoimentos (14/12):** 4 depoimentos reais de leitores do Jornada com Deus (Márcio, Verônica, Carlos, Ana), no quiz e na
-  seção `#depoimentos`, cada um com o nome do material que leu (lista `DEPOIMENTOS` no fim da `index.html`). Círculo com a
-  inicial no lugar de foto: não usar rosto gerado por IA para pessoa real.
+  seção `#depoimentos`, cada um com o nome do material que leu (lista `DEPOIMENTOS` no fim da `index.html`).
+  **Fotos (15/12):** a dona decidiu "Sem rosto só o vendedor. Depoimento sempre com rosto" e confirmou que a página Jornada com
+  Deus é dela. As 4 fotos vieram de lá (`img/depo-*.webp`, campo `foto` de cada depoimento); se a foto falhar, volta a inicial.
+  Pedido e retorno em `OpenBot/Shared/direcao-geral/*frei-diario-rostos-depoimentos-2026-12-15.md`.
 - **Diário versão 2 (15/12):** o PDF do Diário ganhou o guia "O seu momento a sós com Deus" (2 páginas), uma **atitude do
   dia** (com "☐ Fiz hoje") e um espaço **"Hoje eu agradeço por"** em cada um dos 21 dias, mais linhas para escrever (74 páginas).
   O texto original dos 21 dias foi mantido. Fonte: `Landingpage_freimiguel_jornada/Produtos/Frei Miguel Lucero/fonte/`
