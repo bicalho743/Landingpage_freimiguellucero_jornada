@@ -60,6 +60,15 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   a mensagem nova com a oração direto tem 33,7% de abertura e 8,6% de clique. Dos 25 que clicaram "Sim, lembrei", 96% abriram
   a mensagem de Natal e 36% (9 pessoas) clicaram no link de presentes (eram 2). A mudança funcionou. O ManyChat está logado
   no **"Browser 3"** do Chrome (o Browser 1 e o 2 estão deslogados).
+  **Duas automações rodando (14/12):** (1) **afiliado**: "Diga 'Oi' para seus novos seguidores" (novo seguidor → oração →
+  "Sim, lembrei" → link `meli.la/1Y78rJp`) e "LIVRO no Story" (mesmo caminho, quando respondem "livro" num Story);
+  (2) **produtos do Frei**: "Produtos do Frei — comentário → Diário do Despertar" (era o rascunho "NÃO LIGAR"; ligada em
+  14/12). Quem comenta deus/fé/amém/oração/diário no post escolhido recebe no direct o convite com botão para
+  `freimiguellucero.com.br/?utm_source=instagram&utm_medium=dm&utm_campaign=diario&utm_content=comentario` e uma resposta
+  pública no comentário. O link do botão estava quebrado ("ttps://"), foi corrigido.
+  **Plano grátis:** o gatilho de comentário só vale para **um post específico** ("todos os posts" é pago). Para cada vídeo
+  novo: abrir a automação → "+ Novo Gatilho" → escolher o post e uma palavra própria (ex.: DIÁRIO, PAZ, FAMÍLIA). Os números
+  por gatilho mostram qual vídeo trouxe mais gente. Analisar ~21/12.
 - **Afiliado Mercado Livre (05/12):** 4 Stories de Natal escritos para o "Meu Diário de Oração 2027 + terço" (R$ 139,
   ~16% de comissão). Não mandar link de afiliado por DM (regra de canais públicos).
 
