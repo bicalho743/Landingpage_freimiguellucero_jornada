@@ -11,7 +11,7 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - Contato público: **`freimiguellucero@gmail.com`**, o e-mail da conta do Frei (corrigido em 14/12; de 20/11 a 14/12 a página
   mostrava `freimiguel@gmail.com`, que não é a caixa do Frei; antes disso era corujalabs.dev@gmail.com).
 
-## Onde paramos (15/12/2026)
+## Onde paramos (16/12/2026)
 - **Esteira de produtos (14/12), venda orgânica:** principal "Diário do Despertar" (Kiwify, checkout `CmDZNfS`; renomeado em 14/12 para
   "Diário do Despertar — 21 dias com Deus", com descrição e capa novas) a **R$ 19,90** (Diário + certificado). No checkout, **5 order bumps (o
   máximo)**: 21 Dias pela Prosperidade R$ 9,90, Orações pela Família R$ 9,90, Jornada de Cura com Deus R$ 9,90,
@@ -44,6 +44,12 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   (`diario_dias.py` com os 21 dias, `diario.py` com o resto, gerar com `python gerar.py diario`). Na área de membros do Diário,
   o PDF antigo (`Sinais_De_Deus_Diario_Do_Despertar_21_Dias.pdf`, guardado na pasta Produtos) foi trocado pelo novo. A página de
   venda conta as novidades. (As orações pela família já são o extra "Orações pela Família".)
+- **Pixel da Meta (16/12):** até 16/12 a página **não tinha nenhum Pixel**. A dona criou o "Pixel Frei Diario do Despertar"
+  (ID `29484206947895800`, portfólio tamaraorganiza, conta de anúncios Low Ticket), já ligado no produto da Kiwify com a API de
+  Conversões. Na `index.html` (fim do `<head>`): PageView e ViewContent (R$ 19,90, BRL) ao abrir, e InitiateCheckout no clique de
+  qualquer link `pay.kiwify.com.br` (a página espera 0,3 s para o evento sair). A compra (Purchase) é enviada pela Kiwify; não há
+  página de obrigado própria (o obrigado é da Kiwify). Conferido no ar em 16/12 no Chrome: os 3 eventos chegam (200).
+  Obs.: a Meta descarta o `content_name`; e o Chromium automático (Playwright) é bloqueado como robô, então testar no Chrome normal.
 - **Order bump da Batalha (15/12):** a descrição deixou de ser "Adicionar a compra" e passou a dizer o que são as 12 orações.
 - Pedido antigo "cadastrar no perfil da Tâmara": esclarecer com o Solano.
 - **Histórico limpo (14/12):** os PDFs pagos foram apagados de todo o histórico (git filter-repo + push forçado).
