@@ -1542,6 +1542,31 @@
     .extras-lead { text-align: center; opacity: .75; margin: 0 auto 24px; max-width: 560px; }
     .extras-grid .receive-value { font-weight: 700; }
 </style>
+  <!-- Meta Pixel "Pixel Frei Diario do Despertar" (portfólio tamaraorganiza), pedido da dona em 16/12/2026.
+       PageView e ViewContent ao abrir; InitiateCheckout no clique de cada botão que leva à Kiwify.
+       A compra (Purchase) é enviada pela própria Kiwify, onde o Pixel e a API de Conversões estão ligados. -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '29484206947895800');
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', { content_name: 'Diário do Despertar', content_type: 'product', value: 19.90, currency: 'BRL' });
+    // InitiateCheckout em qualquer link para a Kiwify (espera um instante para o evento sair antes de trocar de página).
+    document.addEventListener('click', function (ev) {
+      var a = ev.target.closest && ev.target.closest('a[href*="pay.kiwify.com.br"]');
+      if (!a) return;
+      fbq('track', 'InitiateCheckout', { content_name: 'Diário do Despertar', value: 19.90, currency: 'BRL' });
+      if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || a.target === '_blank') return;
+      ev.preventDefault();
+      setTimeout(function () { location.href = a.href; }, 300);
+    });
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+    src="https://www.facebook.com/tr?id=29484206947895800&ev=PageView&noscript=1"></noscript>
+  <!-- Fim do Meta Pixel -->
 </head>
 <body>
 
