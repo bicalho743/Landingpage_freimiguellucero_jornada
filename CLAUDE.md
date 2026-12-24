@@ -22,8 +22,8 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   **Lembrete das 7h desligado:** precisa da chave da OneSignal nos segredos do repositório do app (passos no README dele).
   **Checkout da Bíblia com artes (24/12):** banner com o Frei, 7 dias de garantia, depoimentos e foto do Frei, no computador e no
   celular (versões separadas no editor da Kiwify). Artes e fonte em `../biblia-kiwify/`. A página ganhou o bloco da garantia.
-  Os depoimentos são 3 dos 4 reais da Jornada com Deus, com o nome do material que cada pessoa leu. **Não inventar depoimento da
-  Bíblia:** ela ainda não tem comprador; o texto para pedir está em `../biblia-kiwify/PEDIDO-DE-DEPOIMENTO.md`.
+  Os depoimentos são 3 dos 4 reais da Jornada com Deus, com o nome do material que cada pessoa leu. O texto para
+  pedir os da Bíblia está em `../biblia-kiwify/PEDIDO-DE-DEPOIMENTO.md`.
 - **ManyChat (24/12):** automação BÍBLIA/biblia LIVE, presa ao vídeo "Seu pai carrega tudo calado", leva a `/biblia/`.
   A legenda desse vídeo já pede "Comenta BÍBLIA" (trocada em 24/12), mas a fala e o texto na tela ainda dizem "Comente Amém".
   **DIÁRIO, FAMÍLIA e PROSPERIDADE: 0 disparos** desde 15/12. Motivos: estão presas a um post antigo e as legendas dos
