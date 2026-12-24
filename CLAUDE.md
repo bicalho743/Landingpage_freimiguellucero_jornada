@@ -21,6 +21,7 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   **Falta (Solano):** ouvir os 30 vídeos e conferir a doutrina (atenção ao 26 e ao 30), testar no Android e no iPhone.
   **Lembrete das 7h desligado:** precisa da chave da OneSignal nos segredos do repositório do app (passos no README dele).
 - **ManyChat (24/12):** automação BÍBLIA/biblia LIVE, presa ao vídeo "Seu pai carrega tudo calado", leva a `/biblia/`.
+  A legenda desse vídeo já pede "Comenta BÍBLIA" (trocada em 24/12), mas a fala e o texto na tela ainda dizem "Comente Amém".
   **DIÁRIO, FAMÍLIA e PROSPERIDADE: 0 disparos** desde 15/12. Motivos: estão presas a um post antigo e as legendas dos
   últimos vídeos pedem "Comente Amém"; nenhuma pede a palavra. "Diga 'Oi'" tem 307 disparos e 8,9% de clique, e está
   **parada** (não se sabe quem parou). Próximo passo: trocar o final dos vídeos (`CTA-videos-Frei.md`) e prender o gatilho ao vídeo novo.
