@@ -1519,6 +1519,16 @@
     .quiz-verso { font-family: var(--font-serif); font-style: italic; font-size: 22px; line-height: 1.45; color: var(--ink-soft); margin-top: 22px; }
     .quiz-verso small { display: block; font-style: normal; font-family: var(--font-sans); font-size: 12px; letter-spacing: 1.5px; color: var(--gold); margin-top: 8px; }
 
+    /* Convite para A Bíblia contada pelo Frei (/biblia/) */
+    .quiz-biblia { display: block; text-align: center; margin-top: 20px; padding: 14px 16px; border: 1.5px solid var(--gold); border-radius: 14px; font-size: 17px; line-height: 1.4; color: var(--ink); text-decoration: none; background: var(--white); }
+    .biblia-convite { background: var(--ink); color: #f6ecd8; padding: 64px 20px; }
+    .biblia-convite > div { max-width: 860px; margin: 0 auto; display: grid; gap: 28px; align-items: center; }
+    .biblia-convite img { width: min(240px, 70vw); border-radius: 16px; margin: 0 auto; display: block; }
+    .biblia-convite h2 { font-family: var(--font-serif); font-weight: 600; font-size: clamp(32px, 6vw, 44px); line-height: 1.12; margin-bottom: 14px; color: #f6ecd8; }
+    .biblia-convite p { font-family: var(--font-body); font-size: 19px; line-height: 1.55; margin-bottom: 24px; color: #e6d8bb; }
+    .biblia-convite a { display: inline-block; background: var(--gold); color: #22170d; font-family: var(--font-body); font-weight: 600; font-size: 19px; padding: 16px 26px; border-radius: 12px; text-decoration: none; }
+    @media (min-width: 760px) { .biblia-convite > div { grid-template-columns: 260px 1fr; } }
+
     /* ===== DEPOIMENTOS (quiz e página) ===== */
     .dep-lista { display: flex; flex-direction: column; gap: 14px; margin: 14px 0 20px; }
     .dep-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 18px; box-shadow: 0 6px 18px rgba(15,10,6,.06); text-align: left; }
@@ -1593,6 +1603,7 @@
         <p class="quiz-lead">Responda 4 perguntas e veja como começar a sua caminhada.</p>
         <button type="button" class="quiz-btn" data-avancar>Descobrir minha jornada</button>
         <p class="quiz-note">Leva menos de 1 minuto</p>
+        <a class="quiz-biblia" href="biblia/">Prefere ouvir histórias? Conheça <strong>A Bíblia contada pelo Frei</strong></a>
       </section>
 
       <!-- 1. Dor -->
@@ -2189,6 +2200,18 @@
     </div>
   </section>
 
+  <!-- A BÍBLIA CONTADA PELO FREI -->
+  <section class="biblia-convite" id="biblia">
+    <div>
+      <img src="biblia/img/01-filho-prodigo.webp" alt="Cena da história do filho pródigo" loading="lazy">
+      <div>
+        <h2>A Bíblia contada pelo Frei</h2>
+        <p>30 histórias da Bíblia com palavras simples, em vídeos de cerca de 1 minuto e meio. Uma por dia, no seu celular, por R$ 19,90. Você pode assistir a uma delas inteira, de graça.</p>
+        <a href="biblia/">Conhecer as histórias</a>
+      </div>
+    </div>
+  </section>
+
   <!-- FOOTER -->
   <footer>
     <div class="footer-cross">
@@ -2204,7 +2227,8 @@
       <a href="#jornada">A Jornada</a> · 
       <a href="#recebe">O Conteúdo</a> · 
       <a href="#frei">Frei Miguel</a> · 
-      <a href="#faq">Dúvidas</a>
+      <a href="#faq">Dúvidas</a> · 
+      <a href="biblia/">A Bíblia contada pelo Frei</a>
     </p>
     <p class="footer-legal">
       <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="mailto:freimiguellucero@gmail.com">freimiguellucero@gmail.com</a>
@@ -2430,6 +2454,12 @@
     document.getElementById('quiz-pular').addEventListener('click', function () { respostas = {}; terminar(); });
     mostrar(0);
   })();
+
+  // Leva a origem da visita (utm etc.) para a página da Bíblia.
+  if (location.search) document.querySelectorAll('a[href="biblia/"]').forEach(function (a) {
+    var q = new URLSearchParams(location.search); q.delete('direto');
+    if (q.toString()) a.href = 'biblia/?' + q;
+  });
 </script>
 </body>
 </html>

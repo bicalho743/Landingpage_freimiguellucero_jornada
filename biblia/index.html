@@ -39,7 +39,7 @@ section{padding:60px 0}
 .fila img{aspect-ratio:3/4;object-fit:cover;object-position:top;width:100%}
 .fila figcaption{padding:10px 12px;font-size:1.05rem;line-height:1.25}
 .lista{display:grid;gap:26px}.lista ul{padding-left:20px;margin-top:8px}.lista li{margin:5px 0}
-.compra{text-align:center;background:var(--ink);color:#f6ecd8}
+.tela{scroll-margin:20px}.compra{text-align:center;background:var(--ink);color:#f6ecd8}
 .preco{font:600 4rem/1 'Cormorant Garamond',Georgia,serif;color:var(--gold);margin:8px 0}
 .compra ul{list-style:none;padding:0;margin:18px auto 28px;max-width:420px}.compra li{padding:9px 0;border-bottom:1px solid #4b3826}
 details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600;font-size:1.15rem}details p{margin-top:10px;color:var(--mid)}
@@ -47,9 +47,75 @@ details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointe
 footer{padding:30px 0 40px;font-size:1rem;text-align:center;color:var(--mid)}footer a{color:var(--gold-d)}
 @media(min-width:760px){.hero{padding:60px 0 70px}.hero .w{grid-template-columns:1.2fr .8fr}.passos{grid-template-columns:repeat(3,1fr)}.fila{grid-template-columns:repeat(4,1fr)}.lista{grid-template-columns:repeat(3,1fr)}.gar .w{grid-template-columns:.8fr 1.2fr}}
 @media(max-width:759px){.hero .btn,.compra .btn{display:block}}
+/* Quiz rápido de entrada (pular: ?direto=1) */
+.qz{position:fixed;inset:0;z-index:50;overflow-y:auto;background:var(--linen)}.qz[hidden],.qz [hidden]{display:none}
+body.preso{overflow:hidden}
+.qz>div{max-width:540px;min-height:100%;margin:0 auto;padding:18px 20px 34px;display:flex;flex-direction:column}
+.qz .topo{display:flex;justify-content:space-between;align-items:center;min-height:48px;color:var(--gold-d)}
+.qz .topo button,.qz .pular{background:none;border:0;font:inherit;color:var(--gold-d);cursor:pointer;min-height:48px;text-decoration:underline}
+.qz .barra{height:6px;border-radius:9px;background:var(--line);margin:6px 0 26px}.qz .barra i{display:block;height:100%;border-radius:9px;background:var(--gold);transition:width .3s}
+.qz h2{font-size:clamp(1.9rem,7.4vw,2.5rem);margin-bottom:20px}
+.qz .foto{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;border-radius:16px;margin-bottom:22px}
+.qz .op{display:block;width:100%;text-align:left;font:inherit;font-size:1.15rem;line-height:1.35;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:17px 18px;margin-bottom:12px;cursor:pointer}
+.qz .op:hover{border-color:var(--gold)}.qz .btn{border:0;font-family:inherit;width:100%;cursor:pointer;margin-top:22px}
+.qz button:focus-visible{outline:3px solid var(--gold-d);outline-offset:2px}
+.qz .res p{margin-bottom:14px;font-size:1.15rem}.qz .pular{margin:auto auto 0;padding-top:16px}
 </style>
 </head>
 <body>
+<div class="qz" id="qz" role="dialog" aria-modal="true" aria-label="Perguntas rápidas" hidden><div>
+  <div class="topo"><span>Frei Miguel Lucero</span><button type="button" id="qz-voltar" hidden>Voltar</button></div>
+  <div class="barra" id="qz-barra" hidden><i></i></div>
+  <div id="qz-tela" aria-live="polite"></div>
+  <button type="button" class="pular" id="qz-pular">Pular e ver a página</button>
+</div></div>
+<script>
+// Quiz rápido: 3 perguntas e um resultado. Não aparece com ?direto=1, com # no link ou para quem já fez nesta aba.
+(function(){
+  var qz=document.getElementById('qz'),tela=document.getElementById('qz-tela'),barra=document.getElementById('qz-barra'),voltar=document.getElementById('qz-voltar');
+  var feito=false;try{feito=sessionStorage.getItem('quiz_biblia')==='feito'}catch(e){}
+  if(feito||location.hash||new URLSearchParams(location.search).get('direto')==='1')return;
+  var P=[
+    ['O que mais atrapalha você de ler a Bíblia?',[
+      ['As palavras são difíceis','O Frei conta cada história com palavras simples. Depois, você lê o capítulo já sabendo o que aconteceu.'],
+      ['Não sei por onde começar','O caminho já vem pronto: são 30 histórias, e cada dia abre a próxima.'],
+      ['Falta tempo','Cada vídeo tem cerca de 1 minuto e meio.'],
+      ['Começo e logo paro','É uma história por dia. Se você perder um dia, ela continua lá esperando.']]],
+    ['Quais histórias você mais quer conhecer?',[
+      ['As de Jesus','Você vai ouvir O filho pródigo, A multiplicação dos pães, Jesus acalma a tempestade e outras.'],
+      ['As de Maria','Você vai ouvir O “sim” de Maria, Maria visita Isabel, Maria aos pés da cruz e outras.'],
+      ['As do Antigo Testamento','Você vai ouvir Noé e o dilúvio, Davi e Golias, Moisés e a sarça ardente e outras.'],
+      ['Todas, conheço muito pouco','Você vai ouvir histórias do começo ao fim da Bíblia, de A criação do mundo a O túmulo vazio.']]],
+    ['Qual é o seu melhor momento do dia?',[
+      ['De manhã, antes de tudo','Pode ser logo cedo, junto com o café.'],
+      ['Numa pausa durante o dia','Pode ser numa pausa, onde você estiver, pelo celular.'],
+      ['À noite, antes de dormir','Pode ser à noite, e a oração curta fecha o seu dia.']]]
+  ],r=[],n=-1;
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+  function ir(k){
+    n=k;tela.textContent='';qz.scrollTop=0;voltar.hidden=k<0;barra.hidden=k<0||k>=P.length;
+    barra.firstElementChild.style.width=(k+1)/P.length*100+'%';
+    var h,b;
+    if(k<0){
+      var f=el('img','foto');f.src='img/frei.webp';f.alt='Frei Miguel Lucero acenando em um jardim';tela.appendChild(f);
+      h=el('h2','','Quer conhecer a Bíblia sem se perder?');tela.appendChild(h);tela.appendChild(el('p','','São 3 perguntas rápidas, só de tocar na resposta.'));
+      b=el('button','btn','Começar');b.type='button';b.onclick=function(){ir(0)};tela.appendChild(b);
+    }else if(k<P.length){
+      h=el('h2','',P[k][0]);tela.appendChild(h);
+      P[k][1].forEach(function(o,i){var x=el('button','op',o[0]);x.type='button';x.onclick=function(){r[k]=i;ir(k+1)};tela.appendChild(x)});
+    }else{
+      var d=el('div','res');h=el('h2','','A Bíblia contada pelo Frei combina com você');d.appendChild(h);
+      P.forEach(function(q,i){d.appendChild(el('p','',q[1][r[i]][1]))});
+      b=el('button','btn','Assistir a uma história grátis');b.type='button';b.onclick=fim;d.appendChild(b);tela.appendChild(d);
+    }
+    if(k>=0){h.tabIndex=-1;h.style.outline='none';h.focus()}
+  }
+  function fim(){try{sessionStorage.setItem('quiz_biblia','feito')}catch(e){}qz.hidden=true;document.body.classList.remove('preso');
+    if(n>=P.length)document.querySelector('.tela').scrollIntoView({block:'center'});else scrollTo(0,0)}
+  voltar.onclick=function(){ir(n-1)};document.getElementById('qz-pular').onclick=fim;
+  document.body.classList.add('preso');qz.hidden=false;ir(-1);
+})();
+</script>
 <header class="hero"><div class="w">
   <div>
     <p class="marca">Frei Miguel Lucero</p>
@@ -113,7 +179,7 @@ footer{padding:30px 0 40px;font-size:1rem;text-align:center;color:var(--mid)}foo
   <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias para pedir o dinheiro de volta, pela própria Kiwify ou pelo e-mail freimiguellucero@gmail.com.</p></details>
 </div></section>
 
-<footer><div class="w"><a href="../privacidade.html">Política de Privacidade</a> · <a href="../termos.html">Termos de Uso</a> · <a href="mailto:freimiguellucero@gmail.com">freimiguellucero@gmail.com</a></div></footer>
+<footer><div class="w"><a href="../">Página do Frei Miguel</a> · <a href="../privacidade.html">Política de Privacidade</a> · <a href="../termos.html">Termos de Uso</a> · <a href="mailto:freimiguellucero@gmail.com">freimiguellucero@gmail.com</a></div></footer>
 <script>
 // Leva a origem da visita (utm etc.) para o checkout da Kiwify, igual à página do Diário.
 (function(){var q=new URLSearchParams(location.search);document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(a){var d=new URL(a.href);['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','fbclid'].forEach(function(n){var v=q.get(n);if(v)d.searchParams.set(n,v.slice(0,200))});a.href=d})})();
