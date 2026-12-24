@@ -20,7 +20,7 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   Decisão do Solano: nenhum aviso de IA no produto (só na bio do perfil).
   **Falta (Solano):** ouvir os 30 vídeos e conferir a doutrina (atenção ao 26 e ao 30), testar no Android e no iPhone.
   **Lembrete das 7h desligado:** precisa da chave da OneSignal nos segredos do repositório do app (passos no README dele).
-  **Checkout da Bíblia com artes (24/12):** banner com o Frei, 7 dias de garantia, depoimentos e foto do Frei, no computador e no
+  **Checkout da Bíblia com artes (24/12):** banner com o Frei, 7 dias de garantia, fala do Frei, depoimentos e foto dele, no computador e no
   celular (versões separadas no editor da Kiwify). Artes e fonte em `../biblia-kiwify/`. A página ganhou o bloco da garantia.
   Os depoimentos são 3 dos 4 reais da Jornada com Deus, com o nome do material que cada pessoa leu. O texto para
   pedir os da Bíblia está em `../biblia-kiwify/PEDIDO-DE-DEPOIMENTO.md`.
