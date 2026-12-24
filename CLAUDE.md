@@ -11,7 +11,19 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
 - Contato público: **`freimiguellucero@gmail.com`**, o e-mail da conta do Frei (corrigido em 14/12; de 20/11 a 14/12 a página
   mostrava `freimiguel@gmail.com`, que não é a caixa do Frei; antes disso era corujalabs.dev@gmail.com).
 
-## Onde paramos (16/12/2026)
+## Onde paramos (24/12/2026)
+- **Produto novo no ar (24/12): "A Bíblia contada pelo Frei"**, R$ 19,90, 30 histórias em vídeo, uma por dia, 12 meses.
+  Página: `freimiguellucero.com.br/biblia/` (pasta `biblia/`; a história do filho pródigo é a amostra grátis). Checkout Kiwify
+  `krzdIkn` (conta da Tâmara), área de membros com o link do app e perguntas comuns. Sem Pixel (venda orgânica) e sem order bump.
+  O **app** fica no repositório **privado** `app-biblia-do-frei` (pasta ao lado desta), publicado pelo Render a cada push.
+  O endereço completo do app é conteúdo pago: **não escrever aqui** (repositório público); está no README do repositório privado.
+  Decisão do Solano: nenhum aviso de IA no produto (só na bio do perfil).
+  **Falta (Solano):** ouvir os 30 vídeos e conferir a doutrina (atenção ao 26 e ao 30), testar no Android e no iPhone.
+  **Lembrete das 7h desligado:** precisa da chave da OneSignal nos segredos do repositório do app (passos no README dele).
+- **ManyChat (24/12):** automação BÍBLIA/biblia LIVE, presa ao vídeo "Seu pai carrega tudo calado", leva a `/biblia/`.
+  **DIÁRIO, FAMÍLIA e PROSPERIDADE: 0 disparos** desde 15/12. Motivos: estão presas a um post antigo e as legendas dos
+  últimos vídeos pedem "Comente Amém"; nenhuma pede a palavra. "Diga 'Oi'" tem 307 disparos e 8,9% de clique, e está
+  **parada** (não se sabe quem parou). Próximo passo: trocar o final dos vídeos (`CTA-videos-Frei.md`) e prender o gatilho ao vídeo novo.
 - **Esteira de produtos (14/12), venda orgânica:** principal "Diário do Despertar" (Kiwify, checkout `CmDZNfS`; renomeado em 14/12 para
   "Diário do Despertar — 21 dias com Deus", com descrição e capa novas) a **R$ 19,90** (Diário + certificado). No checkout, **5 order bumps (o
   máximo)**: 21 Dias pela Prosperidade R$ 9,90, Orações pela Família R$ 9,90, Jornada de Cura com Deus R$ 9,90,
