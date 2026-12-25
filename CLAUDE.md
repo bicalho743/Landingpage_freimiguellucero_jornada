@@ -26,6 +26,8 @@ Trabalho no PC: ver bicalho743/meu-enxoval-em-dia/docs/CLAUDE-NO-PC.md
   pedir os da Bíblia está em `../biblia-kiwify/PEDIDO-DE-DEPOIMENTO.md`.
   **Quiz rápido da Bíblia (24/12):** `/biblia/` abre com 3 perguntas e um resultado que leva à história grátis. Pular: `?direto=1`
   ou link com `#`; não repete na mesma aba. A página do Frei leva à Bíblia pela abertura do quiz, por um bloco no fim e pelo rodapé.
+  **App com página inicial (25/12):** Hoje, Histórias, Orações e Meu cantinho; a pessoa escolhe por onde começar (detalhes no README do app).
+  O Solano instalou no celular dele. **Falta para o lembrete:** ele entrar na OneSignal e pôr a chave no segredo do repositório do app.
 - **ManyChat (24/12):** automação BÍBLIA/biblia LIVE, presa ao vídeo "Seu pai carrega tudo calado", leva a `/biblia/`.
   A legenda desse vídeo já pede "Comenta BÍBLIA" (trocada em 24/12), mas a fala e o texto na tela ainda dizem "Comente Amém".
   **DIÁRIO, FAMÍLIA e PROSPERIDADE: 0 disparos** desde 15/12. Motivos: estão presas a um post antigo e as legendas dos
